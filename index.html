@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>Skibidi Hub</title>
+
+<style>
+
+body{
+margin:0;
+background:black;
+font-family:Arial;
+color:#cfcfcf;
+overflow:hidden;
+}
+
+/* estrelas */
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background-image:
+radial-gradient(white 1px, transparent 1px);
+background-size:40px 40px;
+opacity:0.35;
+}
+
+/* menu */
+.menu{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background:#1b1b1b;
+width:280px;
+padding:20px;
+border-radius:16px;
+box-shadow:0 0 25px rgba(0,0,0,0.8);
+}
+
+/* titulo */
+.title{
+text-align:center;
+font-size:22px;
+margin-bottom:10px;
+}
+
+/* botões topo */
+.tabs{
+display:flex;
+justify-content:center;
+gap:8px;
+margin-bottom:15px;
+}
+
+.tab{
+background:#2b2b2b;
+padding:5px 12px;
+border-radius:8px;
+font-size:13px;
+}
+
+/* grid */
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+}
+
+/* caixas */
+.box{
+background:#262626;
+border-radius:12px;
+padding:10px;
+font-size:13px;
+}
+
+/* texto pequeno */
+.small{
+font-size:11px;
+opacity:0.6;
+}
+
+/* switch */
+.switch{
+margin-top:6px;
+}
+
+/* slider */
+.slider{
+width:100%;
+}
+
+/* seletor */
+.select{
+margin-top:6px;
+width:100%;
+background:#2b2b2b;
+border:none;
+color:#cfcfcf;
+padding:5px;
+border-radius:6px;
+}
+
+/* botão */
+.inject{
+margin-top:15px;
+width:100%;
+padding:10px;
+border:none;
+background:#d9d9d9;
+color:black;
+border-radius:10px;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+
+<div class="title">SKIBIDI HUB</div>
+
+<div class="tabs">
+<div class="tab">funções</div>
+<div class="tab">info</div>
+</div>
+
+<div class="grid">
+
+<div class="box">
+ATIVAR PRECISION
+<div class="small">ativar precision?</div>
+<input class="switch" type="checkbox">
+habilitar
+</div>
+
+<div class="box">
+AUMENTAR PRECISÃO
+<div class="small">aumentar precisão?</div>
+<input class="switch" type="checkbox">
+habilitar
+</div>
+
+<div class="box">
+REMOVER LAG
+<div class="small">melhora o desempenho?</div>
+<input class="switch" type="checkbox">
+habilitar
+</div>
+
+<div class="box">
+<span id="valor">0</span>
+<input class="slider" type="range" min="0" max="100" value="0"
+oninput="valor.innerText=this.value">
+</div>
+
+<div class="box">
+FPS
+<div class="small">aumentar fps?</div>
+<input class="switch" type="checkbox">
+habilitar
+</div>
+
+<div class="box">
+SELETOR
+<div class="small">onde mirar?</div>
+
+<select class="select">
+<option value="peito">peito</option>
+<option value="cabeca">cabeça</option>
+</select>
+
+</div>
+
+</div>
+
+<button class="inject">INJETAR</button>
+
+</div>
+
+</body>
+</html>
